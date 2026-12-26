@@ -1,0 +1,40 @@
+{
+  "name": "gravewave-audio",
+  "version": "0.1.1",
+  "description": "Agent skill for deterministic procedural sound-effect synthesis, spectrogram A/B comparison, and offline WAV repair.",
+  "license": "MIT",
+  "author": "Cruz1122",
+  "homepage": "https://github.com/Cruz1122/gravewave-audio#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Cruz1122/gravewave-audio.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Cruz1122/gravewave-audio/issues"
+  },
+  "keywords": [
+    "agent-skills",
+    "claude-skills",
+    "codex-skills",
+    "ai-agents",
+    "audio",
+    "sound-design",
+    "foley",
+    "sfx",
+    "spectrogram",
+    "audio-repair",
+    "procedural-audio"
+  ],
+  "files": [
+    "skills",
+    "README.md",
+    "LICENSE",
+    "AUDIO-SOURCES.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

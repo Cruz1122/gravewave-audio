@@ -1,0 +1,72 @@
+{
+  "tool": "gravewave-audio",
+  "command": "synth",
+  "version": "0.1.1",
+  "preset": "keyboard",
+  "seed": 7,
+  "sample_rate": 48000,
+  "channels": 1,
+  "length_samples": 117445,
+  "length_seconds": 2.446771,
+  "event_count": 12,
+  "events": [
+    {
+      "onset_seconds": 0.215,
+      "release_seconds": 0.2767
+    },
+    {
+      "onset_seconds": 0.3279,
+      "release_seconds": 0.4194
+    },
+    {
+      "onset_seconds": 0.4276,
+      "release_seconds": 0.4926
+    },
+    {
+      "onset_seconds": 0.5603,
+      "release_seconds": 0.6312
+    },
+    {
+      "onset_seconds": 0.8336,
+      "release_seconds": 0.9015
+    },
+    {
+      "onset_seconds": 0.9921,
+      "release_seconds": 1.0855
+    },
+    {
+      "onset_seconds": 1.2052,
+      "release_seconds": 1.294
+    },
+    {
+      "onset_seconds": 1.4553,
+      "release_seconds": 1.5298
+    },
+    {
+      "onset_seconds": 1.6336,
+      "release_seconds": 1.7263
+    },
+    {
+      "onset_seconds": 1.7296,
+      "release_seconds": 1.8224
+    },
+    {
+      "onset_seconds": 1.8712,
+      "release_seconds": 1.9566
+    },
+    {
+      "onset_seconds": 1.9998,
+      "release_seconds": 2.0668
+    }
+  ],
+  "files": {
+    "raw": {
+      "name": "raw.wav",
+      "sha256": "c489bb8817b22eb00397861134e724024f8f081022dc7e78aefb97710ef14c7f"
+    },
+    "refined": {
+      "name": "refined.wav",
+      "sha256": "309f91306de7b03667bc72e4a5dfb4302db35277f390685d2262bd5e410dc9e1"
+    }
+  }
+}

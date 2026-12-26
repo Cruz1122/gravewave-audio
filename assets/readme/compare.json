@@ -1,0 +1,123 @@
+{
+  "tool": "gravewave-audio",
+  "command": "compare",
+  "version": "0.1.1",
+  "title": null,
+  "paired": {
+    "time_limit_s": 2.446771,
+    "amplitude_limit_full_scale": 0.935829,
+    "frequency_limit_hz": 20000.0,
+    "db_scale_dbfs": [
+      -110.0,
+      0.0
+    ],
+    "display": "mono downmix of channels; linear amplitude in full scale (1.0 = 0 dBFS); spectrogram level in dBFS referenced to a full-scale sine with a 20 ms analysis window"
+  },
+  "before": {
+    "name": "raw.wav",
+    "length_samples": 117445,
+    "length_seconds": 2.446771,
+    "sample_rate": 48000,
+    "channels": 1,
+    "rms_dbfs": -24.7372,
+    "peak_dbfs": -1.4116,
+    "crest_db": 23.3256,
+    "dc_offset": 0.000706,
+    "clipped_samples": 0,
+    "clip_events": 0,
+    "band_energy_dbfs": {
+      "sub_20_60": -33.6355,
+      "low_60_250": -28.9119,
+      "mid_250_2000": -31.413,
+      "high_2000_8000": -30.3845,
+      "air_8000_nyquist": -81.9997
+    },
+    "transients": {
+      "count": 13,
+      "onset_times_seconds": [
+        0.0025,
+        0.2135,
+        0.3265,
+        0.4265,
+        0.5585,
+        0.8315,
+        0.9905,
+        1.2035,
+        1.4535,
+        1.6325,
+        1.7285,
+        1.8695,
+        1.9985
+      ],
+      "max_rise_db": 88.542,
+      "onset_rate_per_second": 5.3131
+    }
+  },
+  "after": {
+    "name": "refined.wav",
+    "length_samples": 117445,
+    "length_seconds": 2.446771,
+    "sample_rate": 48000,
+    "channels": 1,
+    "rms_dbfs": -24.3853,
+    "peak_dbfs": -0.9999,
+    "crest_db": 23.3855,
+    "dc_offset": 4e-06,
+    "clipped_samples": 0,
+    "clip_events": 0,
+    "band_energy_dbfs": {
+      "sub_20_60": -52.8806,
+      "low_60_250": -29.6236,
+      "mid_250_2000": -29.117,
+      "high_2000_8000": -28.9501,
+      "air_8000_nyquist": -43.1573
+    },
+    "transients": {
+      "count": 16,
+      "onset_times_seconds": [
+        0.2135,
+        0.3275,
+        0.4255,
+        0.5585,
+        0.8305,
+        0.9015,
+        0.9895,
+        1.0865,
+        1.2035,
+        1.4535,
+        1.6335,
+        1.7275,
+        1.8225,
+        1.8695,
+        1.9525,
+        1.9985
+      ],
+      "max_rise_db": 25.205,
+      "onset_rate_per_second": 6.5392
+    }
+  },
+  "delta": {
+    "length_samples": 0,
+    "length_seconds": 0.0,
+    "rms_dbfs": 0.3519,
+    "peak_dbfs": 0.4117,
+    "crest_db": 0.0599,
+    "clipped_samples": 0,
+    "clip_events": 0,
+    "band_energy_dbfs": {
+      "sub_20_60": -19.2451,
+      "low_60_250": -0.7117,
+      "mid_250_2000": 2.296,
+      "high_2000_8000": 1.4344,
+      "air_8000_nyquist": 38.8424
+    },
+    "transient_count": 3
+  },
+  "artifacts": {
+    "metrics": "compare.json",
+    "waveform": "waveform.png",
+    "spectrogram": "spectrogram.png",
+    "playback_before": "before.wav",
+    "playback_after": "after.wav"
+  }
+}
